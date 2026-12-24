@@ -4,7 +4,7 @@
   humans. If you want to know more about me, you can explore my
   <a href="https://it-chhean.me">journey</a>.
 </p>
-<br />![Uploading writing.svg…]()
+<br />
 
 <p>
   <img src="./about.svg" width="32%" alt="About me: 3rd year computer science and engineering student at RUPP" />
