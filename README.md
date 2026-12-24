@@ -5,9 +5,3 @@
   <a href="https://it-chhean.me">journey</a>.
 </p>
 <br />
-
-<p>
-  <img src="./about.svg" width="32%" alt="About me: 3rd year computer science and engineering student at RUPP" />
-  <img src="./projects.svg" width="32%" alt="Projects: tools and other things I've built" />
-  <img src="./writing.svg" width="32%" alt="Writing: published articles, thoughts and insights" />
-</p>
